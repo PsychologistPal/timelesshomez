@@ -81,16 +81,19 @@ header.top{position:sticky;top:0;z-index:20;background:#faf8f4f2;backdrop-filter
 </div></section>
 
 <style>
-.strip{background:var(--green);color:#fff;padding:26px max(5vw,18px)}
-.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1200px;margin-inline:auto}
-.sg div{display:flex;align-items:center;gap:14px}.sg b{font:700 44px/1 "Cormorant Garamond",serif;color:var(--gold2);white-space:nowrap}
-.sg span{font-size:15px;color:#dfe6e2}
-@media(max-width:760px){.sg{grid-template-columns:minmax(0,1fr)}}
+.strip{background:var(--green);color:#fff;padding:clamp(30px,4vw,44px) max(5vw,18px)}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1100px;margin-inline:auto}
+.sg div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:6px 24px}
+.sg div+div{border-inline-start:1px solid #d8b87855}
+.sg b{font:700 clamp(40px,4.4vw,56px)/1 "Cormorant Garamond",serif;color:var(--gold2);white-space:nowrap;unicode-bidi:isolate}
+html[dir=rtl] .sg b{font-family:"Vazirmatn",serif;font-weight:800;font-size:clamp(32px,3.6vw,44px)}
+.sg span{font-size:15px;line-height:1.5;color:#dfe6e2;max-width:22em}
+@media(max-width:760px){.sg{grid-template-columns:minmax(0,1fr);gap:18px}.sg div+div{border-inline-start:0;border-top:1px solid #d8b87855;padding-top:18px}}
 </style>
 <div class="strip"><div class="sg">
-  <div><b>2</b><span data-i="s1">cities: Toronto and Tehran</span></div>
-  <div><b>3 in 1</b><span data-i="s2">design, build and project management under one roof</span></div>
-  <div><b>30+</b><span data-i="s3">before and after projects shared on Instagram</span></div>
+  <div><b dir="ltr" data-i="n1">2</b><span data-i="s1">cities: Toronto and Tehran</span></div>
+  <div><b dir="auto" data-i="n2">3 in 1</b><span data-i="s2">design, build and project management under one roof</span></div>
+  <div><b dir="ltr" data-i="n3">30+</b><span data-i="s3">before and after projects shared on Instagram</span></div>
 </div></div>
 
 <style>
@@ -268,7 +271,7 @@ const G=[["kitchen","k","Kitchen renovation","بازسازی آشپزخانه","
 const CAT={a:["All","همه"],k:["Kitchens","آشپزخانه"],b:["Bathrooms","حمام"],i:["Interiors","داخلی"],e:["Exteriors","بیرونی"]};
 const FA={mS:"خدمات",mW:"قبل و بعد",mH:"روند کار",mA:"درباره ما",mC:"تماس",quote:"درخواست قیمت",
 hk:"بازسازی · ساخت خانه · طراحی · تورنتو و تهران",h1:"خانه‌تان را بازسازی می‌کنیم، ماندگار و زیبا.",hl:"تایم‌لس هومز آشپزخانه، حمام، زیرزمین، فضای داخلی و نمای ساختمان را طراحی و بازسازی می‌کند و خانه‌های اختصاصی می‌سازد. یک تیم، پروژه شما را از اولین بازدید تا تحویل نهایی پیش می‌برد.",c1:"برآورد قیمت بگیرید",c2:"قبل و بعدها را ببینید",t1:"طراحی",t2:"اجرا و بازسازی",t3:"مدیریت پروژه",bdH:"پروژه‌های واقعی",bdP:"همه عکس‌های این سایت کار خود ماست.",
-s1:"شهر: تورنتو و تهران",s2:"طراحی، اجرا و مدیریت پروژه زیر یک سقف",s3:"پروژه قبل و بعد در اینستاگرام",
+n1:"۲",n2:"۳ در ۱",n3:"۳۰+",s1:"شهر: تورنتو و تهران",s2:"طراحی، اجرا و مدیریت پروژه زیر یک سقف",s3:"پروژه قبل و بعد در اینستاگرام",
 svK:"چه کاری انجام می‌دهیم",svH:"هر چه خانه‌تان لازم دارد، از یک تیم",v1:"آشپزخانه",v1p:"چیدمان جدید، کابینت سفارشی، جزیره، صفحه سنگی و لوازم توکار.",v2:"حمام",v2p:"دوش شیشه‌ای، کاشی بزرگ‌ابعاد، روشویی و عایق‌کاری کامل.",v3:"زیرزمین",v3p:"تبدیل زیرزمین خام به آشپزخانه، فضای نشیمن و سوئیت.",v4:"فضای داخلی و پله",v4p:"پله، دیوار تلویزیون، کارهای چوبی، نورپردازی و متریال.",v5:"نما و فضای بیرونی",v5p:"نمای جدید، ورودی، فنس و محوطه‌سازی که چهره خانه را عوض می‌کند.",v6:"ساخت خانه و مدیریت پروژه",v6p:"ساخت خانه اختصاصی، نقشه‌های مجوز و مدیریت کامل پروژه.",ask:"درخواست قیمت ←",
 wK:"نمونه کارها",wH:"قبل و بعد",wL:"پروژه‌های واقعی تیم ما. روی هر عکس بزنید تا بزرگ شود.",wIg:"پروژه‌های بیشتر در اینستاگرام ‎@timelesshomez ←",
 vK:"در کارگاه",vH:"کار را از نزدیک ببینید",vd1:"بازسازی آشپزخانه",vd2:"آماده‌سازی پیش از نقاشی",vd3:"نمای تمام‌شده",
