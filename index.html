@@ -51,7 +51,7 @@ h2{font-size:clamp(34px,4.6vw,56px)}p{margin:0}a{color:inherit}
 </div>
 
 <style>
-.ext{position:relative;height:230vh}
+.ext{position:relative;height:190vh}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:linear-gradient(#141c1a 0%,#24322e 55%,#33433e 100%)}
 .house{position:absolute;inset:0;transform-origin:50% 76%;will-change:transform}
 .roof{position:absolute;left:8%;right:8%;top:46%;height:14px;background:#0f1513;box-shadow:0 10px 30px #0008}
@@ -87,18 +87,24 @@ h2{font-size:clamp(34px,4.6vw,56px)}p{margin:0}a{color:inherit}
       <div class="roof"></div>
       <div class="wall"><div class="slats l"></div><div class="slats r"></div><div class="win l"></div><div class="win r"></div>
         <div class="sign">Timeless Homez</div>
-        <div class="frame"><div class="leaf l" id="lL"></div><div class="leaf r" id="lR"></div></div></div>
+        <div class="frame"><video class="fv" src="media/kitchen.mp4" muted loop playsinline autoplay></video><div class="leaf l" id="lL"></div><div class="leaf r" id="lR"></div></div></div>
       <div class="ground"></div><div class="step"></div><div class="lamp a"></div><div class="lamp b"></div>
     </div>
     <div class="glow" id="glow"></div>
     <div class="intro" id="intro">
-      <span class="lab" data-i="h1l">Toronto · Tehran</span>
-      <h1 data-i="h1">Come in. This is how we build.</h1>
-      <p data-i="h1p">Custom homes, design and project management in Toronto and Tehran. Scroll to open the door and take the elevator through our work.</p>
+      <span class="lab" data-i="h1l">Architecture · Renovation · Custom homes</span>
+      <h1 data-i="h1">We design, build and renovate homes in Toronto and Tehran.</h1>
+      <p data-i="h1p">Kitchens, bathrooms, basements, façades and full custom homes. Tell us about your project and we will take it from first sketch to keys.</p>
+      <div class="hcta"><a class="btn p big" href="#contact" data-i="ctaH">Start your project</a><a class="btn big" href="#kitchen" data-i="ctaW">See our work</a></div>
+      <div class="chips" aria-label="Quick start"><span data-i="chipL">I need help with:</span>
+        <a href="#contact" data-type="2" data-i="c2">Kitchen</a><a href="#contact" data-type="3" data-i="c3">Bathroom</a><a href="#contact" data-type="4" data-i="c4">Basement</a><a href="#contact" data-type="1" data-i="c1">Full renovation</a><a href="#contact" data-type="0" data-i="c0">Custom home</a><a href="#contact" data-type="5" data-i="c5">Façade</a></div>
     </div>
     <div class="hint" id="hint"><span data-i="hint">Scroll to enter</span><i></i></div>
   </div>
 </section>
+
+<div class="mq" aria-hidden="true"><div class="mqi" id="mqi"></div></div>
+
 
 <style>
 .lift{position:fixed;inset-inline-end:max(2vw,12px);top:50%;transform:translateY(-50%);z-index:25;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 8px;background:#151c1acc;border:1px solid #c9a66b55;backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .4s}
@@ -112,6 +118,8 @@ h2{font-size:clamp(34px,4.6vw,56px)}p{margin:0}a{color:inherit}
 @media(max-width:700px){.lift{top:auto;bottom:10px;left:50%;right:auto;transform:translateX(-50%);flex-direction:row;padding:6px 8px}.lift .now{display:none}.lift a{width:40px;height:40px}.lift a span{display:none}}
 </style>
 <nav class="lift" id="lift" aria-label="Floors"><div class="now" id="now">G</div></nav>
+<a class="btn p fab" id="fab" href="#contact" data-i="ctaS">Start a project</a>
+<div id="elev" aria-hidden="true"><i class="l"></i><i class="r"></i><div class="ind"><b id="indN">G</b><span id="indT"></span></div></div>
 
 <style>
 .lobby{background:var(--g)}
@@ -131,6 +139,12 @@ h2{font-size:clamp(34px,4.6vw,56px)}p{margin:0}a{color:inherit}
 .svc div{padding:22px 20px 0 0}.svc div+div{padding-inline-start:20px;border-inline-start:1px solid #ffffff14}
 .svc b{display:block;font:600 22px/1.2 "Cormorant Garamond",serif;color:var(--gold2);margin-bottom:6px}html[dir=rtl] .svc b{font-family:Vazirmatn;font-size:18px}
 .svc span{color:var(--mut);font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(36px,4vw,56px);border:1px solid #d9b46f55;background:linear-gradient(160deg,#18221f,#0c1110)}
+.stats div{padding:26px 22px}.stats div+div{border-inline-start:1px solid #d9b46f33}
+.stats b{display:block;font:600 clamp(44px,5vw,68px)/1 "Cormorant Garamond",serif;background:linear-gradient(180deg,#fff0c8,#c3924a);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px;white-space:nowrap}
+.stats b small{font-size:.45em;margin:0 4px}
+.stats span{color:#dfe2db;font-size:15px}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-inline-start:0}.stats div:nth-child(n+3){border-top:1px solid #d9b46f33}}
 @media(max-width:860px){.lg{grid-template-columns:minmax(0,1fr)}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.svc div:nth-child(3){border-inline-start:0;padding-inline-start:0}.svc div{padding-bottom:20px}}
 @media(max-width:460px){.svc{grid-template-columns:minmax(0,1fr)}.svc div+div{border-inline-start:0;padding-inline-start:0;border-top:1px solid #ffffff14}}
 </style>
@@ -150,6 +164,13 @@ h2{font-size:clamp(34px,4.6vw,56px)}p{margin:0}a{color:inherit}
     <div><b data-i="sv2">Renovation</b><span data-i="sv2p">Kitchens, bathrooms, basements, façades and full gut renovations.</span></div>
     <div><b data-i="sv3">Interior design</b><span data-i="sv3p">Feature walls, stairs, lighting and finishes with a clear identity.</span></div>
     <div><b data-i="sv4">Project management</b><span data-i="sv4p">Trades, schedule and quality handled from start to handover.</span></div>
+  </div>
+
+  <div class="stats">
+    <div><b>2</b><span data-i="st1">cities, one standard: Toronto and Tehran</span></div>
+    <div><b>3<small>in</small>1</b><span data-i="st2">design, build and project management under one roof</span></div>
+    <div><b>30+</b><span data-i="st3">real before and after stories shared on Instagram</span></div>
+    <div><b>A–Z</b><span data-i="st4">from the first sketch and permits to the final handover</span></div>
   </div>
 </div></section>
 
@@ -186,6 +207,34 @@ h2{font-size:clamp(34px,4.6vw,56px)}p{margin:0}a{color:inherit}
 .strip{display:grid;grid-auto-flow:column;grid-auto-columns:42%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:14px}.strip>div{position:relative;aspect-ratio:4/5;border:1px solid var(--gold);scroll-snap-align:start;overflow:hidden}.strip img{width:100%;height:100%;object-fit:cover}}
 </style>
 <main id="floors"></main>
+
+<style>
+.ba{background:radial-gradient(ellipse 60% 70% at 0% 100%,#22332d,transparent 60%),#0d1211}
+.bag{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start;max-width:1240px;margin:28px auto 0}
+.cmp{position:relative;aspect-ratio:4/5;max-height:82vh;margin-inline:auto;width:100%;overflow:hidden;border:2px solid #e3c27f;box-shadow:0 0 0 10px #0a0e0d,0 0 0 11px #d9b46f80,0 40px 80px -20px #000;background:#0a0e0d;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0a0e0d}
+.cmp .bp{filter:grayscale(1) invert(1) sepia(1) hue-rotate(175deg) saturate(2.4) brightness(.8) contrast(1.3)}
+.cmp .grid{position:absolute;inset:0;background-image:linear-gradient(#9fc3ff22 1px,transparent 1px),linear-gradient(90deg,#9fc3ff22 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.cmp .top{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .ln{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#f4deaa;box-shadow:0 0 18px #f4deaa;pointer-events:none}
+.cmp .kn{position:absolute;top:50%;left:var(--x,50%);width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0c8,#c3924a);display:grid;place-items:center;color:#14100a;font-weight:700;pointer-events:none;box-shadow:0 6px 20px #000a}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .tg{position:absolute;top:12px;font-size:13px;font-weight:700;padding:6px 10px;background:#0a0e0dd9;border:1px solid #e3c27f;color:#f4deaa;pointer-events:none}
+.cmp .tg.a{left:12px}.cmp .tg.b{right:12px}
+.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.thumbs button{position:relative;aspect-ratio:4/5;padding:0;border:1px solid #d9b46f55;background:#0a0e0d;cursor:pointer;overflow:hidden}
+.thumbs button img{width:100%;height:100%;object-fit:cover;opacity:.6;transition:opacity .3s}
+.thumbs button[aria-pressed=true]{border:2px solid #f4deaa;box-shadow:0 0 20px #d9b46f55}.thumbs button[aria-pressed=true] img,.thumbs button:hover img{opacity:1}
+.ba p.lead{color:#dfe2db;font-size:17px;margin-top:14px}
+@media(max-width:860px){.bag{grid-template-columns:minmax(0,1fr)}.cmp{max-height:none}}
+</style>
+<section class="floor ba" id="ba" data-floor="07">
+  <div class="fh"><span class="num">07</span><h2 data-i="baH">Before and after</h2></div>
+  <div class="bag">
+    <div class="cmp" id="cmp"><img id="cA" alt=""><div class="top"><img id="cB" class="bp" alt=""><div class="grid"></div></div><div class="ln"></div><div class="kn">⇆</div><span class="tg a" data-i="tgA">Built</span><span class="tg b" data-i="tgB">Drawing</span><input type="range" id="cR" min="0" max="100" value="50" aria-label="Compare drawing and built photo"></div>
+    <div><p class="lead" data-i="baP">Every project starts as a drawing and ends as a real home. Drag across the frame to turn the blueprint into the finished photo, and pick another project below.</p><div class="thumbs" id="thumbs"></div></div>
+  </div>
+</section>
 
 <style>
 .arch{background:#151c1a}
@@ -248,7 +297,8 @@ textarea{min-height:120px;resize:vertical}
 <section class="band roofb" id="contact" data-floor="R"><div class="wrap cg">
   <div>
     <span class="lab" data-i="coL">Rooftop · Let’s talk</span>
-    <h2 data-i="coH" style="margin-top:10px">Together, let’s bring your vision to life.</h2>
+    <h2 data-i="coH" style="margin-top:10px">Have a project? Give it to us.</h2>
+    <div class="cosub"><div data-i="cs1">Send us your request with a few details</div><div data-i="cs2">We get back to you to talk it through</div><div data-i="cs3">Site visit, design and a clear plan</div></div>
     <div class="cl">
       <a href="mailto:timelesshomez@gmail.com"><span data-i="kE">Email</span><b>timelesshomez@gmail.com</b></a>
       <a href="tel:+16472421384"><span data-i="kP">Phone</span><b dir="ltr">+1 647 242 1384</b></a>
@@ -289,7 +339,7 @@ body::before{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;op
 /* hero */
 .stage{background:radial-gradient(ellipse 90% 60% at 50% 100%,#2f4a40 0%,transparent 70%),linear-gradient(#05080a 0%,#0c1513 45%,#1a2a25 100%)}
 .stage::before{content:"";position:absolute;inset:0 0 50% 0;background-image:radial-gradient(1px 1px at 12% 22%,#fff9 50%,transparent),radial-gradient(1px 1px at 28% 12%,#fff7 50%,transparent),radial-gradient(1.5px 1.5px at 44% 30%,#fffa 50%,transparent),radial-gradient(1px 1px at 63% 16%,#fff8 50%,transparent),radial-gradient(1px 1px at 78% 26%,#fff7 50%,transparent),radial-gradient(1.5px 1.5px at 90% 10%,#fff9 50%,transparent),radial-gradient(1px 1px at 6% 40%,#fff5 50%,transparent),radial-gradient(1px 1px at 86% 42%,#fff5 50%,transparent)}
-.intro h1{font-size:clamp(38px,5.6vw,80px);background:linear-gradient(180deg,#ffffff 30%,#f1dcae);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.intro h1{font-size:clamp(30px,4.2vw,58px);background:linear-gradient(180deg,#ffffff 30%,#f1dcae);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
 html[dir=rtl] .intro h1{background:none;color:#fbf8f2}
 .intro .lab{color:#f4deaa;letter-spacing:.08em}
 .intro p{color:#e6e2da}
@@ -342,30 +392,66 @@ input,select,textarea{background:#070b0a;border-color:#d9b46f66;color:#fbf8f2}
 .lift a{border-color:#d9b46f88;background:radial-gradient(circle at 35% 30%,#2b2416,#0d0b07)}
 .lift a[aria-current=true]{background:radial-gradient(circle at 35% 30%,#fff0c8,#c3924a);color:#14100a;box-shadow:0 0 22px #f4deaa99}
 footer{background:#070a09}
+.drs{position:absolute;left:18%;right:18%;top:16%;bottom:20%;overflow:hidden;z-index:4;pointer-events:none}
+.drs i{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(90deg,#ffffff06 0 2px,transparent 2px 5px),linear-gradient(90deg,#1d2321,#59605c 45%,#3b423f 55%,#1a1f1d);transition:transform 1.3s cubic-bezier(.75,0,.2,1) .35s}
+.drs i.l{left:0;box-shadow:inset -1px 0 0 #f4deaa}.drs i.r{right:0;box-shadow:inset 1px 0 0 #f4deaa}
+.drs b{position:absolute;top:10%;left:50%;transform:translateX(-50%);font:600 28px/1 "Cormorant Garamond",serif;color:#f4deaa;text-shadow:0 0 12px #f4deaa;transition:opacity .4s .2s}
+.room.in .drs i.l{transform:translateX(-102%)}.room.in .drs i.r{transform:translateX(102%)}.room.in .drs b{opacity:0}
+@media(max-width:760px){.drs{left:10%;right:10%;top:10%;bottom:16%}}
+#elev{position:fixed;inset:0;z-index:70;pointer-events:none}
+#elev i{position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(90deg,#ffffff06 0 2px,transparent 2px 5px),linear-gradient(90deg,#141917,#4d5551 50%,#262c2a);transition:transform .65s cubic-bezier(.75,0,.25,1)}
+#elev i.l{left:0;transform:translateX(-101%);box-shadow:inset -2px 0 0 #f4deaa}#elev i.r{right:0;transform:translateX(101%);box-shadow:inset 2px 0 0 #f4deaa}
+#elev.shut{pointer-events:auto}#elev.shut i{transform:none}
+#elev .ind{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;opacity:0;transition:opacity .3s}
+#elev.shut .ind{opacity:1;transition-delay:.4s}
+#elev .ind b{display:block;font:600 clamp(80px,14vw,160px)/1 "Cormorant Garamond",serif;background:linear-gradient(180deg,#fff0c8,#c3924a);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+#elev .ind span{color:#f4deaa;font-size:15px}
+@media (prefers-reduced-motion:reduce){.drs,#elev{display:none}}
 .fh .city{margin-inline-start:8px}
-@media(min-width:701px){.roof{top:50%}.wall{top:calc(50% + 14px)}}
+@media(min-width:701px){.roof{top:58%}.wall{top:calc(58% + 14px)}}
+@media(max-width:700px){.roof{top:74%}.wall{top:calc(74% + 14px)}.intro .lab{font-size:13px}.intro p,.chips span{display:none}.intro{top:84px}}
+.hcta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.btn.big{min-height:54px;padding:0 30px;font-size:16px}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;align-items:center;margin-top:18px;font-size:14px;color:#f4deaa}
+.chips a{text-decoration:none;padding:8px 14px;border:1px solid #d9b46f66;border-radius:999px;color:#fbf8f2;background:#0a0e0d99;transition:.2s}
+.chips a:hover{background:#d9b46f;color:#14100a}
+.fv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.mq{overflow:hidden;background:linear-gradient(90deg,#c99a4e,#f4deaa,#c99a4e);color:#14100a;padding:14px 0;border-block:1px solid #f4deaa}
+.mqi{display:flex;gap:40px;width:max-content;animation:mq 40s linear infinite;font:600 20px/1 "Cormorant Garamond",serif;white-space:nowrap}
+html[dir=rtl] .mqi{font-family:Vazirmatn;font-size:16px;animation-direction:reverse}
+.mqi span::after{content:"◆";margin-inline-start:40px;font-size:12px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+.rcta{margin-top:24px}
+.fd .go{grid-column:1/-1;display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 22px;border:1px solid #d9b46f55;background:linear-gradient(90deg,#d9b46f1a,transparent)}
+.fd .go p{font-size:17px;margin:0;color:#fbf8f2}
+.fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:26;display:none}
+@media(max-width:700px){.fab.on{display:inline-flex}.lift{bottom:76px}.intro .chips span{width:100%}}
+.cosub{display:grid;gap:10px;margin-top:22px;counter-reset:s}
+.cosub div{display:flex;gap:12px;align-items:center;color:#dfe2db}
+.cosub div::before{counter-increment:s;content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff0c8,#c3924a);color:#14100a;font-weight:700}
 @media(max-height:760px){.intro p{display:none}}
+
 </style>
 <script>
 {
 const ROOMS=[
- {id:"kitchen",n:"01",c:"tor",en:["The kitchen","A full kitchen renovation: the old dark cabinets taken out and replaced with a bright island kitchen, stone counters and built-in appliances. The video follows the room from bare floor to finished space.",["Custom cabinetry and a marble-look island","Built-in fridge, ovens and lighting","Planned and managed from demolition to handover"]],fa:["آشپزخانه","بازسازی کامل آشپزخانه: کابینت‌های تیره قدیمی برداشته شد و جای آن آشپزخانه‌ای روشن با جزیره، صفحه سنگی و لوازم توکار ساخته شد. ویدیو اتاق را از کف خالی تا فضای تمام‌شده نشان می‌دهد.",["کابینت سفارشی و جزیره با سنگ طرح مرمر","یخچال، فر و نورپردازی توکار","طراحی و مدیریت از تخریب تا تحویل"]],v:"media/kitchen.mp4",p:"media/kitchen.jpg",s:["media/reno.jpg","media/winery.jpg"],ig:"https://www.instagram.com/timelesshomez/reel/C8pnAUtqdHe/",ic:"k"},
- {id:"living",n:"02",c:"tor",en:["The living room","A plain wall with an old fireplace turned into a stone-clad TV wall with warm wood shelving and hidden lighting.",["Large-format stone around the TV","Floating wood shelves and storage","Before and after on Instagram"]],fa:["اتاق نشیمن","یک دیوار ساده با شومینه قدیمی تبدیل شد به دیوار تلویزیون با روکش سنگ، قفسه‌های چوبی گرم و نور مخفی.",["سنگ بزرگ‌ابعاد دور تلویزیون","قفسه و فضای ذخیره چوبی معلق","قبل و بعد در اینستاگرام"]],p:"media/tv-wall.jpg",s:["media/reno-3.jpg","media/winery.jpg"],ig:"https://www.instagram.com/timelesshomez/p/C87dhpeKiO6/",ic:"l"},
- {id:"bath",n:"03",c:"tor",en:["The bathroom","A gutted shower rebuilt with large porcelain tile, a frameless glass enclosure and matte black fixtures.",["Frameless glass shower","Large-format porcelain walls and niche","Waterproofing done right underneath"]],fa:["حمام","دوشی که کاملاً تخریب شده بود با کاشی پرسلان بزرگ، کابین شیشه‌ای بدون فریم و شیرآلات مشکی مات از نو ساخته شد.",["کابین دوش شیشه‌ای بدون فریم","دیوار پرسلان بزرگ‌ابعاد و طاقچه","عایق‌کاری اصولی زیر کار"]],p:"media/site-3.jpg",s:["media/reno.jpg","media/reno-3.jpg"],ig:"https://www.instagram.com/timelesshomez/p/C2iWZmErjn2/",ic:"b"},
- {id:"stairs",n:"04",c:"tor",en:["The stairs","An old carpeted staircase rebuilt with new treads, white risers and a black metal railing.",["New hardwood treads and white risers","Black metal balusters and handrail","Before and after on Instagram"]],fa:["پله‌ها","یک راه‌پله قدیمی موکت‌شده با کف‌پله نو، پیشانی سفید و نرده فلزی مشکی بازسازی شد.",["کف‌پله چوبی نو و پیشانی سفید","نرده و دستگیره فلزی مشکی","قبل و بعد در اینستاگرام"]],p:"media/stairs.jpg",s:["media/tv-wall.jpg","media/winery.jpg"],ig:"https://www.instagram.com/timelesshomez/p/C5mFKfsrgyI/",ic:"s"},
- {id:"facade",n:"05",c:"both",en:["The façade","Exteriors that change how a house meets the street: a tired villa re-clad with a clean white façade, new entries, fencing and landscape.",["Before and after façade renovation","New entry doors, fencing and landscaping","Work in Toronto and Tehran"]],fa:["نما","نماهایی که چهره خانه را رو به خیابان عوض می‌کنند: یک ویلای فرسوده با نمای سفید و تمیز، ورودی جدید، فنس و محوطه‌سازی.",["بازسازی نما، قبل و بعد","درب ورودی، فنس و محوطه‌سازی جدید","پروژه در تورنتو و تهران"]],v:"media/site.mp4",p:"media/facade.jpg",s:["media/site.jpg","media/fence.jpg"],ig:"https://www.instagram.com/timelesshomez/p/C-qdpVGus4J/",ic:"f"},
- {id:"site",n:"06",c:"tor",en:["On site","Behind the scenes: protecting floors, prepping walls and getting the details right before a single coat of paint goes on.",["Floor protection and wall prep before painting","Exterior framing and repairs","Progress shared with the client every week"]],fa:["در کارگاه","پشت صحنه: محافظت از کف، آماده‌سازی دیوارها و درست کردن جزئیات پیش از زدن حتی یک لایه رنگ.",["محافظت کف و آماده‌سازی دیوار پیش از نقاشی","اسکلت‌بندی و تعمیرات بیرونی","گزارش هفتگی پیشرفت به کارفرما"]],v:"media/facade.mp4",p:"media/site-2.jpg",s:["media/reno-3.jpg","media/site.jpg"],ig:"https://www.instagram.com/timelesshomez/",ic:"t"}];
+ {id:"kitchen",ty:2,n:"01",c:"tor",en:["The kitchen","A full kitchen renovation: the old dark cabinets taken out and replaced with a bright island kitchen, stone counters and built-in appliances. The video follows the room from bare floor to finished space.",["Custom cabinetry and a marble-look island","Built-in fridge, ovens and lighting","Planned and managed from demolition to handover"]],fa:["آشپزخانه","بازسازی کامل آشپزخانه: کابینت‌های تیره قدیمی برداشته شد و جای آن آشپزخانه‌ای روشن با جزیره، صفحه سنگی و لوازم توکار ساخته شد. ویدیو اتاق را از کف خالی تا فضای تمام‌شده نشان می‌دهد.",["کابینت سفارشی و جزیره با سنگ طرح مرمر","یخچال، فر و نورپردازی توکار","طراحی و مدیریت از تخریب تا تحویل"]],v:"media/kitchen.mp4",p:"media/kitchen.jpg",s:["media/reno.jpg","media/winery.jpg"],ig:"https://www.instagram.com/timelesshomez/reel/C8pnAUtqdHe/",ic:"k"},
+ {id:"living",ty:6,n:"02",c:"tor",en:["The living room","A plain wall with an old fireplace turned into a stone-clad TV wall with warm wood shelving and hidden lighting.",["Large-format stone around the TV","Floating wood shelves and storage","Before and after on Instagram"]],fa:["اتاق نشیمن","یک دیوار ساده با شومینه قدیمی تبدیل شد به دیوار تلویزیون با روکش سنگ، قفسه‌های چوبی گرم و نور مخفی.",["سنگ بزرگ‌ابعاد دور تلویزیون","قفسه و فضای ذخیره چوبی معلق","قبل و بعد در اینستاگرام"]],p:"media/tv-wall.jpg",s:["media/reno-3.jpg","media/winery.jpg"],ig:"https://www.instagram.com/timelesshomez/p/C87dhpeKiO6/",ic:"l"},
+ {id:"bath",ty:3,n:"03",c:"tor",en:["The bathroom","A gutted shower rebuilt with large porcelain tile, a frameless glass enclosure and matte black fixtures.",["Frameless glass shower","Large-format porcelain walls and niche","Waterproofing done right underneath"]],fa:["حمام","دوشی که کاملاً تخریب شده بود با کاشی پرسلان بزرگ، کابین شیشه‌ای بدون فریم و شیرآلات مشکی مات از نو ساخته شد.",["کابین دوش شیشه‌ای بدون فریم","دیوار پرسلان بزرگ‌ابعاد و طاقچه","عایق‌کاری اصولی زیر کار"]],p:"media/site-3.jpg",s:["media/reno.jpg","media/reno-3.jpg"],ig:"https://www.instagram.com/timelesshomez/p/C2iWZmErjn2/",ic:"b"},
+ {id:"stairs",ty:1,n:"04",c:"tor",en:["The stairs","An old carpeted staircase rebuilt with new treads, white risers and a black metal railing.",["New hardwood treads and white risers","Black metal balusters and handrail","Before and after on Instagram"]],fa:["پله‌ها","یک راه‌پله قدیمی موکت‌شده با کف‌پله نو، پیشانی سفید و نرده فلزی مشکی بازسازی شد.",["کف‌پله چوبی نو و پیشانی سفید","نرده و دستگیره فلزی مشکی","قبل و بعد در اینستاگرام"]],p:"media/stairs.jpg",s:["media/tv-wall.jpg","media/winery.jpg"],ig:"https://www.instagram.com/timelesshomez/p/C5mFKfsrgyI/",ic:"s"},
+ {id:"facade",ty:5,n:"05",c:"both",en:["The façade","Exteriors that change how a house meets the street: a tired villa re-clad with a clean white façade, new entries, fencing and landscape.",["Before and after façade renovation","New entry doors, fencing and landscaping","Work in Toronto and Tehran"]],fa:["نما","نماهایی که چهره خانه را رو به خیابان عوض می‌کنند: یک ویلای فرسوده با نمای سفید و تمیز، ورودی جدید، فنس و محوطه‌سازی.",["بازسازی نما، قبل و بعد","درب ورودی، فنس و محوطه‌سازی جدید","پروژه در تورنتو و تهران"]],v:"media/site.mp4",p:"media/facade.jpg",s:["media/site.jpg","media/fence.jpg"],ig:"https://www.instagram.com/timelesshomez/p/C-qdpVGus4J/",ic:"f"},
+ {id:"site",ty:1,n:"06",c:"tor",en:["On site","Behind the scenes: protecting floors, prepping walls and getting the details right before a single coat of paint goes on.",["Floor protection and wall prep before painting","Exterior framing and repairs","Photos and videos of the work on Instagram"]],fa:["در کارگاه","پشت صحنه: محافظت از کف، آماده‌سازی دیوارها و درست کردن جزئیات پیش از زدن حتی یک لایه رنگ.",["محافظت کف و آماده‌سازی دیوار پیش از نقاشی","اسکلت‌بندی و تعمیرات بیرونی","عکس و ویدیوی کارها در اینستاگرام"]],v:"media/facade.mp4",p:"media/site-2.jpg",s:["media/reno-3.jpg","media/site.jpg"],ig:"https://www.instagram.com/timelesshomez/",ic:"t"}];
 const ARCH=[["C90cyYERptZ","kitchen","Kitchen, before and after","آشپزخانه، قبل و بعد"],["C87dhpeKiO6","tv-wall","TV wall","دیوار تلویزیون"],["C-qdpVGus4J","facade","Façade renovation","بازسازی نما"],["C59IIZPrvHA","fence","Fencing and landscape","فنس و محوطه"],["C5mFKfsrgyI","stairs","Stairs","پله"],["C4L8a5RrZWn","reno","Basement kitchen","آشپزخانه زیرزمین"],["C33PmplrlvW","winery","Winery décor","دکور سرداب"],["C3Qjgx8LUok","reno-3","Living room, before","نشیمن، قبل"],["C20Zfitr1yw","site-2","Exterior works","کارهای بیرونی"],["C2sg4yiLi9X","site","House exterior","نمای خانه"],["C2iWZmErjn2","site-3","Shower, before and after","دوش، قبل و بعد"]];
 const ICON={k:'<path d="M10 60h60M14 60V36h52v24M14 44h52M30 36v24M50 36v24M24 20h32v16H24z"/>',l:'<path d="M8 60h64M14 60V44h52v16M20 44v-8h40v8M24 22h32v14H24z"/>',b:'<path d="M10 40h60v6a14 14 0 0 1-14 14H24a14 14 0 0 1-14-14zM18 40V20a6 6 0 0 1 12 0"/>',s:'<path d="M10 64h14V52h14V40h14V28h14V16"/>',f:'<path d="M10 64V30l30-18 30 18v34M10 64h60M26 64V44h12v20M48 44h12v10H48z"/>',t:'<path d="M10 64h60M16 64V24h48v40M16 24l24-12 24 12M28 36h8v8h-8zM44 36h8v8h-8z"/>'};
-const FA={ctaS:"شروع پروژه",h1:"بفرمایید داخل. ما این‌طور می‌سازیم.",h1p:"ساخت خانه اختصاصی، طراحی و مدیریت پروژه در تورنتو و تهران. اسکرول کنید تا در باز شود و با آسانسور کارهای ما را ببینید.",hint:"برای ورود اسکرول کنید",
+const FA={ctaS:"شروع پروژه",h1:"خانه‌ها را در تورنتو و تهران طراحی، اجرا و بازسازی می‌کنیم.",h1p:"آشپزخانه، حمام، زیرزمین، نما و ساخت کامل خانه. از پروژه‌تان بگویید؛ از اولین اسکیس تا تحویل کلید با ماست.",hint:"برای ورود اسکرول کنید",
 lobL:"همکف · لابی",lobH:"به دنیای تحول و بازآفرینی خوش آمدید.",lob1:"تایم‌لس هومز یک استودیوی ساخت، طراحی و بازسازی است. ما سازنده و طراحیم، اما پیش از هر چیز صنعتگرانی هستیم که دغدغه‌مان تبدیل ایده کارفرما به خانه‌ای واقعی و زنده است، با تکیه بر نوآوری، صداقت و کیفیت.",lob2:"چه زنده کردن یک خانه قدیمی باشد، چه بازآفرینی یک خانه مدرن یا ساختن جایی گرم برای خانواده‌ای رو به رشد، هر پروژه با همان دقت در جزئیات پیش می‌رود، از اولین ایده تا آخرین پرداخت. مصالح بادوام و پایدار و کار دست تمیز را انتخاب می‌کنیم تا نتیجه سال‌ها بعد هم درست به نظر برسد.",fRole:"بنیان‌گذار · طراحی و مدیریت پروژه",dirH:"راهنمای طبقات",
 sv1:"خانه اختصاصی",sv1p:"خانه‌های نو که بر اساس زندگی ساکنانشان طراحی و ساخته می‌شوند.",sv2:"بازسازی",sv2p:"آشپزخانه، حمام، زیرزمین، نما و بازسازی کامل.",sv3:"طراحی داخلی",sv3p:"دیوارهای شاخص، پله، نورپردازی و متریال با هویتی روشن.",sv4:"مدیریت پروژه",sv4p:"پیمانکاران، زمان‌بندی و کیفیت، از شروع تا تحویل.",
 arL:"راهرو",arH:"بیشتر از آرشیو",arP:"عکس‌های قبل و بعد، جزئیات و کارهای در حال اجرا. هر قاب پست اصلی را در اینستاگرام باز می‌کند.",
 prL:"راه‌پله",prH:"از اولین بازدید تا تحویل کلید",pr1:"بازدید و بریف",pr1p:"با هم ملک را می‌بینیم و درباره محدوده کار، بودجه و زمان توافق می‌کنیم.",pr2:"طراحی",pr2p:"چیدمان، متریال و تصاویر سه‌بعدی تا وقتی کاملاً مطمئن شوید.",pr3:"مجوز و پیمانکاران",pr3p:"نقشه‌های پرمیت، قیمت‌گیری و زمان‌بندی با پیمانکاران مناسب.",pr4:"اجرا و تحویل",pr4p:"کارگاه را مدیریت می‌کنیم، تک‌تک جزئیات را کنترل می‌کنیم و خانه‌ای تمیز تحویل می‌دهیم.",
-coL:"پشت‌بام · گفت‌وگو کنیم",coH:"بیایید با هم رؤیای شما را بسازیم.",kE:"ایمیل",kP:"تلفن",kW:"کجا",kWv:"تورنتو، کانادا · تهران، ایران",
+coL:"پشت‌بام · گفت‌وگو کنیم",coH:"پروژه دارید؟ به ما بسپاریدش.",kE:"ایمیل",kP:"تلفن",kW:"کجا",kWv:"تورنتو، کانادا · تهران، ایران",
 fCity:"پروژه کجاست؟",cTor:"تورنتو",cTeh:"تهران",fType:"نوع پروژه",fBud:"بودجه",fArea:"محله یا آدرس",fWhen:"کی می‌خواهید شروع کنید؟",fName:"نام شما *",fCon:"تلفن یا ایمیل *",eN:"لطفاً نامتان را بنویسید.",eC:"لطفاً یک راه تماس بنویسید.",fMsg:"درباره پروژه بگویید",fSend:"ارسال درخواست",oH:"درخواست شما آماده است.",oMail:"ارسال با ایمیل",oCopy:"کپی متن",oDM:"ارسال در اینستاگرام",oN:"اگر برنامه ایمیل باز نشد، متن را کپی کنید و به timelesshomez@gmail.com بفرستید.",ftL:"خانه اختصاصی · طراحی · مدیریت پروژه",
-h1l:"تورنتو · تهران",mAbout:"درباره ما",mWork:"پروژه‌ها",mArch:"گالری",mProc:"روند کار",floor:"طبقه",watch:"در اینستاگرام ببینید",soon:"ویدیو به‌زودی",lobby:"لابی",arch:"راهرو",proc:"راه‌پله",roof:"پشت‌بام"};
-const ENX={floor:"Floor",watch:"See on Instagram",soon:"Video coming soon",lobby:"Lobby",arch:"Corridor",proc:"Stairwell",roof:"Rooftop"};
+h1l:"معماری · بازسازی · ساخت خانه",want:"چیزی شبیه این برای خانه خودتان می‌خواهید؟",goB:"پروژه‌تان را شروع کنید",mq:["ساخت خانه اختصاصی","آشپزخانه","حمام","زیرزمین","نما","پله","طراحی داخلی","مدیریت پروژه","تورنتو","تهران"],ctaH:"پروژه‌تان را به ما بسپارید",ctaW:"کارهای ما را ببینید",chipL:"برای چه کاری کمک می‌خواهید؟",c2:"آشپزخانه",c3:"حمام",c4:"زیرزمین",c1:"بازسازی کامل",c0:"ساخت خانه",c5:"نما",cs1:"درخواستتان را با چند جزئیات بفرستید",cs2:"با شما تماس می‌گیریم و صحبت می‌کنیم",cs3:"بازدید، طراحی و یک برنامه روشن",st1:"شهر، یک استاندارد: تورنتو و تهران",st2:"طراحی، اجرا و مدیریت پروژه زیر یک سقف",st3:"داستان واقعی قبل و بعد در اینستاگرام",st4:"از اولین اسکیس و مجوز تا تحویل نهایی",baH:"قبل و بعد",baP:"هر پروژه با یک نقشه شروع می‌شود و به یک خانه واقعی می‌رسد. روی قاب بکشید تا نقشه به عکس کار تمام‌شده تبدیل شود، و از پایین پروژه دیگری انتخاب کنید.",tgA:"ساخته‌شده",tgB:"نقشه",mAbout:"درباره ما",mWork:"پروژه‌ها",mArch:"گالری",mProc:"روند کار",floor:"طبقه",watch:"در اینستاگرام ببینید",soon:"ویدیو به‌زودی",lobby:"لابی",arch:"راهرو",proc:"راه‌پله",roof:"پشت‌بام"};
+const ENX={want:"Want something like this in your home?",goB:"Start your project",mq:["Custom homes","Kitchens","Bathrooms","Basements","Façades","Stairs","Interior design","Project management","Toronto","Tehran"],floor:"Floor",watch:"See on Instagram",soon:"Video coming soon",lobby:"Lobby",arch:"Corridor",proc:"Stairwell",roof:"Rooftop"};
 const OPT={type:{en:["Custom home","Full renovation","Kitchen","Bathroom","Basement","Façade or exterior","Interior design","Project management only"],fa:["خانه اختصاصی","بازسازی کامل","آشپزخانه","حمام","زیرزمین","نما یا محوطه","طراحی داخلی","فقط مدیریت پروژه"]},
 when:{en:["As soon as possible","In 1 to 3 months","In 3 to 6 months","Just exploring"],fa:["هر چه زودتر","۱ تا ۳ ماه دیگر","۳ تا ۶ ماه دیگر","فعلاً در حال بررسی"]},
 tor:{en:["Under $50k CAD","$50k to $150k CAD","$150k to $400k CAD","Over $400k CAD","Not sure yet"],fa:["کمتر از ۵۰ هزار دلار کانادا","۵۰ تا ۱۵۰ هزار دلار کانادا","۱۵۰ تا ۴۰۰ هزار دلار کانادا","بیش از ۴۰۰ هزار دلار کانادا","هنوز مشخص نیست"]},
@@ -382,10 +468,10 @@ function floors(){
  <div class="fh"><span class="num">${r.n}</span><h2>${t[0]}</h2><span class="city">${r.c==="both"?T("cTor")+" · "+T("cTeh"):T(r.c==="tor"?"cTor":"cTeh")}</span></div>
  <div class="room"><div class="pl ceil"></div><div class="pl wl"></div><div class="pl wr"></div><div class="pl flr"></div><div class="back"></div>${pk}<div class="pend"></div>
   <div class="side l">${img(r.s[0],r.ic,t[0])}</div><div class="side r">${img(r.s[1],r.ic,t[0])}</div>
-  <div class="art">${r.v?`<video muted loop playsinline preload="metadata" poster="${r.p}" data-src="${r.v}" data-ic="${r.ic}"></video>`:img(r.p,r.ic,t[0])}
+  <div class="drs"><i class="l"></i><i class="r"></i><b>${r.n}</b></div><div class="art">${r.v?`<video muted loop playsinline preload="metadata" poster="${r.p}" data-src="${r.v}" data-ic="${r.ic}"></video>`:img(r.p,r.ic,t[0])}
   <a class="ig" href="${r.ig}" target="_blank" rel="noopener">${X("watch")}</a>${r.v?`<button class="snd" type="button" aria-label="Sound on or off">🔇</button>`:""}</div></div>
  <div class="strip">${r.s.map(s=>`<div>${img(s,r.ic,t[0])}</div>`).join("")}</div>
- <div class="fd"><p>${t[1]}</p><ul>${t[2].map(x=>`<li>${x}</li>`).join("")}</ul></div></section>`}).join("");
+ <div class="fd"><p>${t[1]}</p><ul>${t[2].map(x=>`<li>${x}</li>`).join("")}</ul><div class="go"><p>${X("want")}</p><a class="btn p" href="#contact" data-type="${r.ty}">${X("goB")}</a></div></div></section>`}).join("");
  $$(".art video").forEach(v=>{v.addEventListener("error",()=>fail(v),true);const s=document.createElement("source");s.src=v.dataset.src;s.type="video/mp4";s.onerror=()=>fail(v);v.appendChild(s);
   const b=v.parentElement.querySelector(".snd");b.onclick=()=>{v.muted=!v.muted;b.textContent=v.muted?"🔇":"🔊";if(!v.muted)v.play().catch(()=>{})}});
  $$(".room").forEach(r=>rio.observe(r));$$(".art video").forEach(v=>vio.observe(v));$$("[data-floor]").forEach(s=>fio.observe(s));
@@ -395,12 +481,33 @@ const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.targ
 const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(!v.play)return;if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.4});
 const fio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const f=e.target.dataset.floor;$("#now").textContent=f;$$(".lift a").forEach(a=>a.setAttribute("aria-current",a.dataset.f===f))}}),{rootMargin:"-45% 0px -45% 0px"});
 function T(k){return lang==="fa"?(FA[k]||EN[k]):EN[k]}
-function lift(){const L=[["G","lobby",X("lobby")],...ROOMS.map(r=>[r.n,r.id,r[lang][0]]),["A","archive",X("arch")],["R","contact",X("roof")]];
+function lift(){const L=[["G","lobby",X("lobby")],...ROOMS.map(r=>[r.n,r.id,r[lang][0]]),["07","ba",T("baH")],["A","archive",X("arch")],["R","contact",X("roof")]];window.__L=L;
  $("#lift").innerHTML=`<div class="now" id="now">G</div>`+L.map(([f,id,n])=>`<a href="#${id}" data-f="${f}"><b>${f}</b><span>${n}</span></a>`).join("");
  $("#dir").innerHTML=L.map(([f,id,n])=>{const r=ROOMS.find(x=>x.id===id);return `<li><a href="#${id}"><span class="fl">${f}</span><span>${n}</span><span class="c">${r?(r.c==="both"?T("cTor")+" · "+T("cTeh"):T(r.c==="tor"?"cTor":"cTeh")):""}</span></a></li>`}).join("")}
 function arch(){$("#corr").innerHTML=ARCH.map((a,i)=>`<a href="https://www.instagram.com/timelesshomez/p/${a[0]}/" target="_blank" rel="noopener"><div class="fr">${img("media/"+a[1]+".jpg","t",a[2])}</div><div class="cap"><b>${lang==="fa"?a[3]:a[2]}</b><span>↗</span></div></a>`).join("")}
 $("#pv").onclick=()=>$("#corr").scrollBy({left:(lang==="fa"?1:-1)*320,behavior:"smooth"});$("#nx").onclick=()=>$("#corr").scrollBy({left:(lang==="fa"?-1:1)*320,behavior:"smooth"});
 $("#corr").addEventListener("keydown",e=>{if(e.key==="ArrowRight")$("#nx").click();if(e.key==="ArrowLeft")$("#pv").click()});
+/* before-after */
+const BA=[["kitchen","Kitchen","آشپزخانه"],["tv-wall","TV wall","دیوار تلویزیون"],["stairs","Stairs","پله"],["facade","Façade","نما"],["site-3","Shower","دوش"],["reno","Basement kitchen","آشپزخانه زیرزمین"]];
+let baI=0;
+function baSet(i){baI=i;const f="media/"+BA[i][0]+".jpg";$("#cA").src=f;$("#cB").src=f;$("#cA").alt=BA[i][lang==="fa"?2:1];$$("#thumbs button").forEach((b,k)=>b.setAttribute("aria-pressed",k===i))}
+function baRender(){$("#thumbs").innerHTML=BA.map((b,i)=>`<button type="button" aria-label="${lang==="fa"?b[2]:b[1]}"><img src="media/${b[0]}.jpg" alt="" loading="lazy"></button>`).join("");$$("#thumbs button").forEach((b,i)=>b.onclick=()=>baSet(i));baSet(baI)}
+$("#cR").addEventListener("input",e=>$("#cmp").style.setProperty("--x",e.target.value+"%"));
+/* elevator ride */
+const elev=$("#elev");let riding=false;
+function ding(){try{const C=window.__ac||(window.__ac=new (window.AudioContext||window.webkitAudioContext)());[[1318,0],[1046,.18]].forEach(([f,t])=>{const o=C.createOscillator(),g=C.createGain();o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(0,C.currentTime+t);g.gain.linearRampToValueAtTime(.18,C.currentTime+t+.01);g.gain.exponentialRampToValueAtTime(.0001,C.currentTime+t+1.1);o.connect(g).connect(C.destination);o.start(C.currentTime+t);o.stop(C.currentTime+t+1.2)})}catch(e){}}
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function ride(id){const L=window.__L||[];const to=L.findIndex(x=>x[1]===id);if(to<0||riding||still){document.getElementById(id)?.scrollIntoView();return}
+ riding=true;const cur=Math.max(0,L.findIndex(x=>x[0]===$("#now").textContent));
+ $("#indN").textContent=L[cur][0];$("#indT").textContent=L[to][2];elev.classList.add("shut");await wait(700);
+ const step=to>cur?1:-1;for(let k=cur;k!==to;k+=step){await wait(Math.max(90,420/Math.abs(to-cur)));$("#indN").textContent=L[k+step][0]}
+ const el=document.getElementById(id);document.documentElement.style.scrollBehavior="auto";el.scrollIntoView();document.documentElement.style.scrollBehavior="";
+ ding();await wait(450);elev.classList.remove("shut");riding=false}
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute("href").slice(1);if(!(window.__L||[]).some(x=>x[1]===id))return;e.preventDefault();ride(id)});
+/* sales bits */
+function mq(){const a=X("mq");$("#mqi").innerHTML=[...a,...a].map(x=>`<span>${x}</span>`).join("")}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-type]");if(!a)return;const v=+a.dataset.type;setTimeout(()=>{const s=$("#type");if(s){s.selectedIndex=v;save()}$("#name")?.focus({preventScroll:true})},1300)},true);
+addEventListener("scroll",()=>{$("#fab").classList.toggle("on",scrollY>innerHeight&&$("#contact").getBoundingClientRect().top>innerHeight)},{passive:true});
 /* door */
 const ext=$("#door"),house=$("#house"),lL=$("#lL"),lR=$("#lR"),glow=$("#glow"),intro=$("#intro"),hint=$("#hint");
 const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -429,7 +536,7 @@ $("#f").addEventListener("input",save);
 $$("[data-i]").forEach(e=>{EN[e.dataset.i]=EN[e.dataset.i]||e.textContent});
 function setLang(l){lang=l;const h=document.documentElement;h.lang=l;h.dir=l==="fa"?"rtl":"ltr";$$("[data-i]").forEach(e=>e.textContent=T(e.dataset.i));
  $("#lEN").setAttribute("aria-pressed",l==="en");$("#lFA").setAttribute("aria-pressed",l==="fa");document.title=l==="fa"?"تایم‌لس هومز":"Timeless Homez";
- fio.disconnect();rio.disconnect();vio.disconnect();lift();floors();arch();opts(true);if($("#out").classList.contains("on"))brief();try{localStorage.setItem("thz-l",l)}catch(e){}}
+ fio.disconnect();rio.disconnect();vio.disconnect();lift();floors();arch();baRender();mq();opts(true);if($("#out").classList.contains("on"))brief();try{localStorage.setItem("thz-l",l)}catch(e){}}
 $("#lEN").onclick=()=>setLang("en");$("#lFA").onclick=()=>setLang("fa");
 $("#yr").textContent=new Date().getFullYear();
 let sv=null,l0="en";try{sv=JSON.parse(localStorage.getItem("thz")||"null");l0=localStorage.getItem("thz-l")||"en"}catch(e){}
